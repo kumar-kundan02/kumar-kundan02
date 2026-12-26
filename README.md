@@ -17,8 +17,8 @@ Here are some ideas to get you started:
 
 # Kumar Kundan
 
-**Software Architect | Distributed Systems & Enterprise GenAI Platforms**  
-*12+ years architecting resilient, high-throughput cloud-native platforms, real-time event-driven backends, and agentic AI systems.*
+**Software Architect | Distributed Systems, Cloud-Native SaaS & Enterprise GenAI**  
+*12+ years architecting mission-critical platforms: 28+ microservices across 13 Azure regions, high-throughput streaming backbones, and production-grade agentic AI systems.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kumar--kundan02-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-kundan02/)
 [![Email](https://img.shields.io/badge/Email-kundan3633%40gmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:kundan3633@gmail.com)
@@ -29,60 +29,63 @@ Here are some ideas to get you started:
 
 ### 🏛️ Executive Summary
 
-As an Enterprise Software Architect, my daily work centers on mission-critical industrial infrastructure and high-concurrency cloud platforms where consistency, sub-second latency, and zero data loss are non-negotiable.
+I am a Software Architect specializing in resilient distributed systems, event-driven architectures, and cloud-native platforms where high availability, sub-second latency, and strict data consistency are non-negotiable.
 
-Because my production contributions are proprietary enterprise intellectual property, this profile serves as an architectural portfolio outlining the **system design principles, architectural trade-offs, and proven production patterns** I have engineered over the past 12+ years.
+Because my production contributions are proprietary enterprise intellectual property, this profile serves as an **architectural portfolio** detailing the system designs, engineering trade-offs, and quantified production outcomes delivered over my 12+ year career.
 
-- 🔭 **Core Specialization:** Large-scale distributed data streaming, resilient microservices (SAGA / Outbox), and production GenAI (MCP, Graph RAG).
-- 💼 **Engagements:** Available for architectural advisory, scalability reviews, technical strategy, and consulting contracts.
+- **Distributed SaaS & Domain-Driven Design (DDD):** Architected multi-tenant cloud platforms encompassing **28+ microservices deployed across 13 global Azure regions**, coordinating state-machine SAGAs across 100,000+ clinical users.
+- **High-Throughput Ingestion & Streaming:** Designed distributed backbones handling **25K–65K events/sec** (bursting to **200K events/sec**) across 20,000+ edge devices.
+- **Diagnostic Latency Elimination:** Implemented asynchronous ingestion pipelines using the **Claim-Check pattern**, slashing critical post-fault diagnostic latency from **~4 hours to under 90 seconds**.
+- **Enterprise GenAI & Agentic Systems:** Architected dual-corpus Graph RAG (15,000+ nodes), custom **Model Context Protocol (MCP)** servers, and autonomous tool-calling pipelines cutting token overhead by **60–70%**.
 
 ---
 
 ### ⚙️ Architecture & Technical Arsenal
 
-| Distributed Systems & EDA | Enterprise GenAI & Data Platforms | Cloud, Edge & Infrastructure |
+| Distributed Systems & DDD | Enterprise GenAI & Cloud-Native | Full-Stack Architecture & Security |
 | :--- | :--- | :--- |
-| • **Event-Driven Architecture (EDA)**<br>• **Apache Kafka** & Azure Event Hubs<br>• **Apache Flink** & ClickHouse<br>• **Distributed SAGA** (MassTransit)<br>• **Transactional Outbox / Inbox**<br>• High Availability & Fault Tolerance | • **Model Context Protocol (MCP)**<br>• **Graph RAG** & pgvector<br>• **Hierarchical Chunking** (Parent-Child)<br>• **Semantic Caching** & Guardrails<br>• Spec-Driven AI (**SpecKit**)<br>• Tool Calling & Agentic Workflows | • **Microsoft Azure** (AKS, Service Bus, Cosmos)<br>• **Kubernetes**, Docker & Helm<br>• **Edge Ingestion** (Protobuf over mTLS)<br>• **SignalR**, WebRTC & Redis Cluster<br>• Envoy Proxy & Service Meshes<br>• Automated CI/CD Pipelines |
+| • **Domain-Driven Design (DDD)** (28+ Bounded Contexts)<br>• **CQRS & MediatR Pipeline Behaviors**<br>• **MassTransit State Machine SAGAs**<br>• **Transactional Outbox / Inbox** (EF Core)<br>• **Event-Driven Architecture** (Kafka, Service Bus)<br>• Automated Architectural Unit Testing | • **Model Context Protocol (MCP)**<br>• **Graph RAG & Vector Search** (pgvector)<br>• **ClickHouse** Columnar Telemetry Analytics<br>• **Azure Kubernetes Service (AKS)** & Helm<br>• **ArgoCD (GitOps)** & **Argo Rollouts** (Blue/Green)<br>• Spec-Driven AI Engineering (SpecKit) | • **Multi-Region Azure** (13 Global Regions)<br>• **SignalR Hubs** & WebRTC Cloud-to-Edge<br>• **Cosmos DB** (Session Consistency, `_etag`)<br>• **React / TypeScript Architecture** (Zustand, Zod)<br>• **HIPAA Compliance** & Data Minimization<br>• NGINX App Protect WAF & Calico Policies |
 
-**Languages & Core Ecosystems:** C# / .NET Core, Python, Java, TypeScript, SQL, Go (Concepts)  
-**Databases & Storage Engines:** PostgreSQL, Azure Cosmos DB, TimescaleDB, ClickHouse, Redis Cluster, MongoDB  
+**Languages & Frameworks:** C# / .NET Core, Python, Java, TypeScript, SQL, Go (Concepts)  
+**Databases & Storage:** Azure Cosmos DB, PostgreSQL, TimescaleDB, ClickHouse, Redis Cluster, MongoDB  
 
 ---
 
-### 🏗️ Architectural Case Studies & Production Patterns
+### 🏗️ Flagship Architectural Case Studies & Production Impact
 
-#### 1. High-Throughput Grid Telemetry & Fault Analysis Engine
-* **Context:** Ingesting real-time streaming data across 200–500 digital substations and 8,000–20,000+ field Intelligent Electronic Devices (IEDs).
-* **Architecture:** 
+#### 1. Global Multi-Tenant Distributed SaaS Platform (FitXP / Nexus)
+* **Scale:** 28+ microservices, 13 Azure regions, 100,000+ healthcare professionals, 1M+ monthly edge device commands.
+* **Core Architecture:**
+  * **Domain-Driven Design:** Structured 28 discrete bounded contexts using Clean/Onion Architecture, decoupled via MassTransit (Azure Service Bus/RabbitMQ) with explicit Anti-Corruption Layers (ACL).
+  * **Distributed Workflow Orchestration:** Coordinated complex clinical workflows using **MassTransit State Machine SAGAs**; eliminated distributed dual-write failure modes with **Transactional Outbox/Inbox** patterns.
+  * **Bidirectional Cloud-to-Edge Streaming:** Built a Hub-per-Bounded-Context **SignalR & WebRTC** infrastructure backed by a Redis cluster, supporting 5,000+ concurrent stateful sessions with 99.9% reliability.
+  * **Resilience & Deployment:** Automated continuous delivery via **ArgoCD (GitOps)** and **Argo Rollouts** (zero-downtime Blue/Green deployments); enforced strict **HIPAA compliance** via automated data minimization.
+
+#### 2. High-Throughput Grid Telemetry & Ingestion Engine
+* **Scale:** Ingestion across 200–500 digital substations and 8,000–20,000+ field Intelligent Electronic Devices (IEDs).
+* **Core Architecture:**
   * Distributed streaming backbone utilizing **Apache Kafka**, **Apache Flink**, and **ClickHouse**, handling **25K–65K events/sec** steady state with a **200K events/sec burst target**.
   * Decoupled multi-megabyte waveform analysis using the **Claim-Check Pattern** over Kafka and Blob Storage.
-* **Measurable Impact:** Reduced post-fault oscillography diagnostic latency from **~4 hours to under 90 seconds** while compressing ~1.2 TB/day of telemetry by **>75%** using columnar encoding.
+  * Implemented Protobuf-over-mTLS with a 72-hour circular NVMe store-and-forward buffer on edge IPCs.
+* **Measurable Impact:** Reduced post-fault oscillography diagnostic latency from **~4 hours to under 90 seconds**; achieved **>75% storage compression** on ~1.2 TB/day of telemetry via ClickHouse columnar encoding; reduced WAN payload by **72%**.
 
-#### 2. Enterprise Graph RAG & Agentic Investigation Workflows
-* **Context:** Disparate engineering documents, event logs, and oscillography data requiring contextualized retrieval and automated investigation.
-* **Architecture:**
+#### 3. Enterprise Graph RAG & Agentic Investigation Workflows
+* **Scale:** Disparate engineering documents, event logs, and oscillography data requiring contextualized retrieval and automated compliance drafting.
+* **Core Architecture:**
   * Dual-corpus **Graph RAG** platform spanning 15,000+ nodes using PostgreSQL (`pgvector`), coupled with hierarchical parent-child chunking and PageIndex document navigation.
-  * Custom **Model Context Protocol (MCP)** server integrating Azure OpenAI tool calling with deterministic compliance policy engines.
-* **Measurable Impact:** Slashed LLM token overhead by **60–70%** while increasing retrieval precision by **>40%**, automating compliance report preparation from hours to under 90 seconds (with human-in-the-loop review).
-
-#### 3. Zero-Dual-Write Microservice Consistency at Scale
-* **Context:** Multi-tenant enterprise clinical calibration platform serving 100,000+ healthcare professionals and field edge devices.
-* **Architecture:**
-  * Choreographed **Distributed SAGA** pattern using MassTransit and Azure Service Bus to govern multi-service device parameter updates.
-  * Enforced **Transactional Outbox and Inbox patterns** via EF Core to eliminate dual-write vulnerabilities under partial network partitions.
-  * Stateful edge device communication via **SignalR and WebRTC** backed by Redis.
-* **Measurable Impact:** Handled **1M+ monthly device messages** across 5,000+ concurrent stateful sessions with **99.9% connection reliability** and 100% at-least-once delivery guarantees.
+  * Custom **Model Context Protocol (MCP)** server integrating Azure OpenAI tool calling with deterministic compliance policy engines and PR guardrails.
+* **Measurable Impact:** Slashed LLM token overhead by **60–70%** while increasing retrieval precision by **>40%**, automating compliance report drafting from hours to under 90 seconds with human-in-the-loop review.
 
 ---
 
 ### 🤝 Consulting, Freelance & Advisory Services
 
-I partner with technical founders, engineering executives, and distributed teams on:
+I partner with engineering leaders, technical founders, and distributed teams on:
 
-1. **Architecture Scalability & Modernization:** Auditing existing systems, resolving distributed consistency/dual-write bottlenecks, and decomposing monolithic systems into event-driven backends.
-2. **Enterprise GenAI & RAG Strategy:** Designing production-grade Model Context Protocol (MCP) integrations, Graph/Vector hybrid retrieval, and agentic workflows that minimize token costs.
-3. **High-Throughput Streaming & Ingestion:** Building low-latency telemetry pipelines, edge-to-cloud communications, and columnar analytical engines.
-4. **Technical Governance & System Design:** Authoring Architecture Decision Records (ADRs), establishing clean microservice boundaries, and mentoring backend leads.
+1. **Architecture Audits & Scalability De-risking:** Evaluating existing microservices, resolving distributed consistency/dual-write bottlenecks, and designing event-driven backends.
+2. **Enterprise GenAI & RAG Strategy:** Designing production-grade Model Context Protocol (MCP) tool integrations, hybrid vector/graph retrieval, and token-optimized agentic workflows.
+3. **High-Throughput Ingestion & Telemetry:** Architecting low-latency streaming pipelines, edge-to-cloud communications, and columnar analytical engines (Kafka, Flink, ClickHouse).
+4. **Technical Governance & System Design:** Authoring Architecture Decision Records (ADRs), establishing bounded context boundaries, and mentoring engineering leads.
 
 ---
 
@@ -91,4 +94,4 @@ I partner with technical founders, engineering executives, and distributed teams
 - **LinkedIn:** [linkedin.com/in/kumar-kundan02](https://www.linkedin.com/in/kumar-kundan02/)
 - **Email:** [kundan3633@gmail.com](mailto:kundan3633@gmail.com)
 - **Phone / WhatsApp:** +91-7057980530
-- **Location:** Bangalore, India *(Open to Global Remote Engagements)*
+- **Location:** Bangalore, India *(Available for Global Remote Engagements)*
