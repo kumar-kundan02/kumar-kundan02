@@ -25,13 +25,12 @@ Because my production contributions are proprietary enterprise intellectual prop
 
 ### ⚙️ Architecture & Technical Arsenal
 
-| Distributed Systems & DDD | Enterprise GenAI & Cloud-Native | Full-Stack Architecture & Security |
+| Distributed Systems & DDD | Enterprise GenAI & Data Platforms | Cloud-Native, Edge & Security |
 | :--- | :--- | :--- |
-| • **Domain-Driven Design (DDD)** (28+ Bounded Contexts)<br>• **CQRS & MediatR Pipeline Behaviors**<br>• **MassTransit State Machine SAGAs**<br>• **Transactional Outbox / Inbox** (EF Core)<br>• **Event-Driven Architecture** (Kafka, Service Bus)<br>• Automated Architectural Unit Testing | • **Model Context Protocol (MCP)**<br>• **Graph RAG & Vector Search** (pgvector)<br>• **ClickHouse** Columnar Telemetry Analytics<br>• **Azure Kubernetes Service (AKS)** & Helm<br>• **ArgoCD (GitOps)** & **Argo Rollouts** (Blue/Green)<br>• Spec-Driven AI Engineering (SpecKit) | • **Multi-Region Azure** (13 Global Regions)<br>• **SignalR Hubs** & WebRTC Cloud-to-Edge<br>• **Cosmos DB** (Session Consistency, `_etag`)<br>• **React / TypeScript Architecture** (Zustand, Zod)<br>• **HIPAA Compliance** & Data Minimization<br>• NGINX App Protect WAF & Calico Policies |
+| • **Domain-Driven Design (DDD)** (28+ Bounded Contexts)<br>• **CQRS & MediatR Pipeline Behaviors**<br>• **MassTransit State Machine SAGAs**<br>• **Transactional Outbox / Inbox** (EF Core)<br>• **Event-Driven Architecture** (Kafka, Azure Service Bus)<br>• Automated Architectural Testing (ArchCheck) | • **Model Context Protocol (MCP)** Server<br>• **Graph RAG & Vector Search** (pgvector)<br>• **Hierarchical Chunking** (Parent-Child & PageIndex)<br>• **ClickHouse** Columnar Telemetry Analytics<br>• **Semantic Caching & Guardrails**<br>• Spec-Driven AI Development (**SpecKit**) | • **Multi-Region Azure** (13 Global Deployment Rings)<br>• **AKS (Kubernetes)**, Helm & Docker<br>• **ArgoCD (GitOps)** & **Argo Rollouts** (Blue/Green)<br>• **Edge Ingestion** (Protobuf over mTLS, NVMe Buffers)<br>• **SignalR Hubs** & WebRTC Cloud-to-Edge<br>• **HIPAA Compliance**, NGINX WAF & Calico Policies |
 
-**Languages & Frameworks:** C# / .NET Core, Python, Java, TypeScript, SQL, Go (Concepts)  
-**Databases & Storage:** Azure Cosmos DB, PostgreSQL, TimescaleDB, ClickHouse, Redis Cluster, MongoDB  
-
+* **Languages & Core Frameworks:** C# / .NET Core *(MassTransit, MediatR, EF Core)*, Python *(FastAPI, FastMCP, Pydantic)*, TypeScript / JavaScript *(React, Zustand, Zod)*, Java, SQL, Go *(Concepts)*
+* **Databases & Storage Engines:** Azure Cosmos DB *(Multi-Region, `_etag`)*, ClickHouse, PostgreSQL *(pgvector)*, TimescaleDB, Redis Cluster, MongoDB, Azure Blob Storage
 ---
 
 ### 🏗️ Flagship Architectural Case Studies & Production Impact
