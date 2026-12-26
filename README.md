@@ -20,8 +20,8 @@ Here are some ideas to get you started:
 **Software Architect | Enterprise Web Platforms & System Design**  
 *Designing scalable architectures, developer tooling, and domain-specific code generation pipelines.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG)
-[![Email](https://img.shields.io/badge/Contact-Consulting%20Inquiries-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:YOUR_EMAIL@domain.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-kundan02/)
+[![Email](https://img.shields.io/badge/Contact-Consulting%20Inquiries-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:kundan3633@gmail.com)
 
 ---
 
